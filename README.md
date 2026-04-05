@@ -1,3 +1,8 @@
+Live demo - https://madhura-narkhede-zorvyn-frontend-in.vercel.app/
+During login process = 
+Password for admin - admin123
+Password for viewer - viewer123
+
 # Madhura-Narkhede-Zorvyn-Frontend-Intern-Assesment-
 # 💼 Finance Dashboard UI
 
